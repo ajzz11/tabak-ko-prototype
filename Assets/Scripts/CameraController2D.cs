@@ -39,8 +39,8 @@ public class CameraController2D : MonoBehaviour
     public Vector2 maxBounds = new Vector2(30f, 5f);
 
     [Header("Wrong-Answer Shake")]
-    public float shakeDuration = 0.25f;
-    public float shakeMagnitude = 0.25f;
+    public float shakeDuration = 0.3f;
+    public float shakeMagnitude = 0.45f;
 
     [Header("Debug")]
     public bool debugLogZoom = false;
@@ -53,6 +53,8 @@ public class CameraController2D : MonoBehaviour
     private Vector3 baseCamPos;
     private float shakeTimer;
     private Vector3 shakeOffset;
+
+    public Vector3 ShakeOffset => shakeOffset;
 
     void Awake()
     {
@@ -149,12 +151,21 @@ public class CameraController2D : MonoBehaviour
             baseCamPos = ClampPosition(baseCamPos, cam.orthographicSize);
         }
 
+        UpdateShakeOffset(dt);
+        transform.position = baseCamPos + shakeOffset;
+    }
+
+    private void UpdateShakeOffset(float dt)
+    {
         if (shakeTimer > 0f)
         {
             shakeTimer -= dt;
+            float progress = shakeDuration > 0f ? Mathf.Clamp01(shakeTimer / shakeDuration) : 0f;
+            float currentMag = shakeMagnitude * Mathf.Lerp(0.35f, 1f, progress);
+
             shakeOffset = new Vector3(
-                Random.Range(-1f, 1f) * shakeMagnitude,
-                Random.Range(-1f, 1f) * shakeMagnitude,
+                Random.Range(-1f, 1f) * currentMag,
+                Random.Range(-1f, 1f) * currentMag,
                 0f
             );
 
@@ -168,8 +179,6 @@ public class CameraController2D : MonoBehaviour
         {
             shakeOffset = Vector3.zero;
         }
-
-        transform.position = baseCamPos + shakeOffset;
     }
 
     private Vector3 ClampPosition(Vector3 pos, float currentOrthoSize)
@@ -248,6 +257,7 @@ public class CameraController2D : MonoBehaviour
     public void ShakeWrongAnswer()
     {
         shakeTimer = shakeDuration;
+        Debug.Log($"[CameraController2D] ShakeWrongAnswer -> timer: {shakeTimer}, mag: {shakeMagnitude}");
     }
 
     void OnDrawGizmosSelected()

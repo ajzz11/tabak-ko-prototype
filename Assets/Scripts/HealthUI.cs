@@ -23,10 +23,14 @@ public class HealthUI : MonoBehaviour
     public float flashDuration = 0.28f;
     public Color damageFlashColor = new Color(1f, 0.15f, 0.15f, 1f);
 
+    private const string ContainerName = "PlayerHealthBar_TopLeft";
+
     private readonly List<Image> heartImages = new List<Image>();
     private readonly List<Image> heartFillBars = new List<Image>();
     private readonly List<GameObject> quarterMeters = new List<GameObject>();
     private readonly List<Coroutine> flashRoutines = new List<Coroutine>();
+    private readonly List<Color> baseHeartColors = new List<Color>();
+    private readonly List<Vector2> baseHeartPositions = new List<Vector2>();
 
     private GameObject containerObj;
     private bool isSubscribed;
@@ -35,12 +39,14 @@ public class HealthUI : MonoBehaviour
     void Awake()
     {
         ResolveReferences();
+        CleanupExistingContainers();
         BuildThreeHeartsUI();
     }
 
-    void Start()
+    void OnEnable()
     {
         ResolveReferences();
+        CleanupExistingContainers();
         BuildThreeHeartsUI();
         SubscribeToHealth();
 
@@ -54,15 +60,18 @@ public class HealthUI : MonoBehaviour
         }
     }
 
-    void OnEnable()
+    void Start()
     {
         ResolveReferences();
-        BuildThreeHeartsUI();
         SubscribeToHealth();
 
         if (playerHealth != null)
         {
             RefreshHearts(playerHealth.currentHealth, playerHealth.maxHealth, 0f, false);
+        }
+        else
+        {
+            RefreshHearts(3f, 3f, 0f, false);
         }
     }
 
@@ -77,6 +86,43 @@ public class HealthUI : MonoBehaviour
                 StopCoroutine(flashRoutines[i]);
                 flashRoutines[i] = null;
             }
+        }
+
+        for (int i = 0; i < heartImages.Count; i++)
+        {
+            if (heartImages[i] != null)
+            {
+                heartImages[i].transform.localScale = Vector3.one;
+                if (i < baseHeartPositions.Count)
+                {
+                    heartImages[i].rectTransform.anchoredPosition = baseHeartPositions[i];
+                }
+                if (i < baseHeartColors.Count)
+                {
+                    heartImages[i].color = baseHeartColors[i];
+                }
+            }
+        }
+    }
+
+    private void CleanupExistingContainers()
+    {
+        if (targetCanvas != null)
+        {
+            for (int i = targetCanvas.transform.childCount - 1; i >= 0; i--)
+            {
+                Transform child = targetCanvas.transform.GetChild(i);
+                if (child != null && child.name == ContainerName)
+                {
+                    Destroy(child.gameObject);
+                }
+            }
+        }
+
+        if (containerObj != null)
+        {
+            Destroy(containerObj);
+            containerObj = null;
         }
     }
 
@@ -138,17 +184,14 @@ public class HealthUI : MonoBehaviour
             return;
         }
 
-        if (containerObj != null)
-        {
-            Destroy(containerObj);
-        }
-
         heartImages.Clear();
         heartFillBars.Clear();
         quarterMeters.Clear();
         flashRoutines.Clear();
+        baseHeartColors.Clear();
+        baseHeartPositions.Clear();
 
-        containerObj = new GameObject("PlayerHealthBar_TopLeft");
+        containerObj = new GameObject(ContainerName);
         containerObj.transform.SetParent(targetCanvas.transform, false);
 
         RectTransform cRect = containerObj.AddComponent<RectTransform>();
@@ -167,16 +210,20 @@ public class HealthUI : MonoBehaviour
             sRect.anchorMin = new Vector2(0f, 0.5f);
             sRect.anchorMax = new Vector2(0f, 0.5f);
             sRect.pivot = new Vector2(0f, 0.5f);
+            Vector2 defaultPos = new Vector2(i * (heartSize + heartSpacing), 0f);
+            sRect.anchoredPosition = defaultPos;
+            baseHeartPositions.Add(defaultPos);
 
             Image img = slot.AddComponent<Image>();
             img.preserveAspect = true;
             img.raycastTarget = false;
             img.sprite = hasCustomSprites ? fullHeartSprite : null;
-            img.color = hasCustomSprites ? Color.white : new Color(0.85f, 0.16f, 0.22f, 1f);
+            Color initialColor = hasCustomSprites ? Color.white : new Color(0.85f, 0.16f, 0.22f, 1f);
+            img.color = initialColor;
             heartImages.Add(img);
+            baseHeartColors.Add(initialColor);
             flashRoutines.Add(null);
 
-            // Subtle quarter-step meter bar underneath (hidden automatically when custom heart sprites are used)
             GameObject barBg = new GameObject("QuarterMeter");
             barBg.transform.SetParent(slot.transform, false);
             RectTransform bRect = barBg.AddComponent<RectTransform>();
@@ -232,9 +279,15 @@ public class HealthUI : MonoBehaviour
             if (img == null) continue;
 
             RectTransform sRect = img.rectTransform;
-            sRect.anchoredPosition = new Vector2(i * (heartSize + heartSpacing), 0f);
+            Vector2 slotPos = new Vector2(i * (heartSize + heartSpacing), 0f);
+            sRect.anchoredPosition = slotPos;
             sRect.sizeDelta = new Vector2(heartSize, heartSize);
             img.preserveAspect = true;
+
+            if (i < baseHeartPositions.Count)
+            {
+                baseHeartPositions[i] = slotPos;
+            }
 
             if (i < quarterMeters.Count && quarterMeters[i] != null)
             {
@@ -295,6 +348,7 @@ public class HealthUI : MonoBehaviour
                 heartFillBars[i].fillAmount = quarterFill;
             }
 
+            Color targetColor;
             if (hasCustomSprites)
             {
                 if (quarterFill >= 0.99f)
@@ -308,17 +362,24 @@ public class HealthUI : MonoBehaviour
                 else
                     img.sprite = emptyHeartSprite;
 
-                img.color = quarterFill > 0.01f ? Color.white : new Color(0.55f, 0.55f, 0.55f, 0.9f);
+                targetColor = quarterFill > 0.01f ? Color.white : new Color(0.55f, 0.55f, 0.55f, 0.9f);
             }
             else
             {
                 img.sprite = null;
                 if (quarterFill >= 0.99f)
-                    img.color = new Color(0.88f, 0.16f, 0.22f, 1f);
+                    targetColor = new Color(0.88f, 0.16f, 0.22f, 1f);
                 else if (quarterFill > 0.01f)
-                    img.color = Color.Lerp(new Color(0.45f, 0.22f, 0.25f, 0.9f), new Color(0.88f, 0.16f, 0.22f, 1f), quarterFill);
+                    targetColor = Color.Lerp(new Color(0.45f, 0.22f, 0.25f, 0.9f), new Color(0.88f, 0.16f, 0.22f, 1f), quarterFill);
                 else
-                    img.color = new Color(0.22f, 0.22f, 0.26f, 0.75f);
+                    targetColor = new Color(0.22f, 0.22f, 0.26f, 0.75f);
+            }
+
+            baseHeartColors[i] = targetColor;
+
+            if (flashRoutines[i] == null)
+            {
+                img.color = targetColor;
             }
 
             if (animateDamage && i == affectedHeartIndex)
@@ -335,25 +396,34 @@ public class HealthUI : MonoBehaviour
     {
         if (targetImage == null) yield break;
 
-        Transform t = targetImage.transform;
+        RectTransform rt = targetImage.rectTransform;
         Vector3 baseScale = Vector3.one;
-        Color originalColor = targetImage.color;
+        Vector2 basePos = index < baseHeartPositions.Count ? baseHeartPositions[index] : rt.anchoredPosition;
+        Color restColor = index < baseHeartColors.Count ? baseHeartColors[index] : targetImage.color;
+
+        float shakeStrength = 8f;
+        float shakeSpeed = 42f;
+        float elapsed = 0f;
 
         targetImage.color = damageFlashColor;
-        t.localScale = baseScale * 1.24f;
+        rt.localScale = baseScale * 1.24f;
 
-        float elapsed = 0f;
         while (elapsed < flashDuration)
         {
             elapsed += Time.unscaledDeltaTime;
             float progress = Mathf.Clamp01(elapsed / flashDuration);
-            t.localScale = Vector3.Lerp(baseScale * 1.24f, baseScale, progress);
-            targetImage.color = Color.Lerp(damageFlashColor, originalColor, progress);
+            float decay = 1f - progress;
+
+            rt.localScale = Vector3.Lerp(baseScale * 1.24f, baseScale, progress);
+            float offsetX = Mathf.Sin(elapsed * shakeSpeed) * shakeStrength * decay;
+            rt.anchoredPosition = basePos + new Vector2(offsetX, 0f);
+            targetImage.color = Color.Lerp(damageFlashColor, restColor, progress);
             yield return null;
         }
 
-        t.localScale = baseScale;
-        targetImage.color = originalColor;
+        rt.localScale = baseScale;
+        rt.anchoredPosition = basePos;
+        targetImage.color = restColor;
         flashRoutines[index] = null;
     }
 }

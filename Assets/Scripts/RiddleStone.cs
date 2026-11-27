@@ -209,7 +209,12 @@ public class RiddleStone : MonoBehaviour
         {
             if (CameraController2D.Instance != null)
             {
+                Debug.Log("[RiddleStone] Calling CameraController2D.ShakeWrongAnswer()");
                 CameraController2D.Instance.ShakeWrongAnswer();
+            }
+            else
+            {
+                Debug.LogWarning("[RiddleStone] CameraController2D.Instance is NULL!");
             }
 
             GameObject player = GameObject.FindGameObjectWithTag("Player");

@@ -791,7 +791,7 @@ Transform:
   m_GameObject: {fileID: 121974023}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -15.3, y: 1.64, z: 0}
+  m_LocalPosition: {x: 55.18, y: 0.04, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3123,7 +3123,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 295908700}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 85e4acb3a6bc9eb42b8af4b9f213c2f0, type: 3}
   m_Name: 
@@ -3138,7 +3138,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 295908700}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 46a64102c4aa2234ab912b15cf434697, type: 3}
   m_Name: 
@@ -3170,15 +3170,15 @@ MonoBehaviour:
   useUnscaledTime: 1
   disableInteractionZoom: 0
   defaultInteractionOrthoSize: 3
-  defaultInteractionOffset: {x: -0.29, y: 1.98}
+  defaultInteractionOffset: {x: -0.29, y: 23.38}
   overrideAllInteractableZooms: 1
   minAllowedOrthoSize: 0.1
   maxAllowedOrthoSize: 20
   useBounds: 1
   minBounds: {x: -18.3, y: 0.98}
   maxBounds: {x: 76.2, y: 5}
-  shakeDuration: 0.25
-  shakeMagnitude: 0.25
+  shakeDuration: 0.28
+  shakeMagnitude: 1.23
   debugLogZoom: 1
 --- !u!1 &316978238
 GameObject:
@@ -4109,7 +4109,7 @@ MonoBehaviour:
   playerHealth: {fileID: 121974031}
   targetCanvas: {fileID: 285755720}
   fullHeartSprite: {fileID: -4963210142512494626, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
-  threeQuarterHeartSprite: {fileID: -7966048051961644990, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
+  threeQuarterHeartSprite: {fileID: -2167671836831350981, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
   halfHeartSprite: {fileID: -8887245879941888783, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
   quarterHeartSprite: {fileID: -7966048051961644990, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
   emptyHeartSprite: {fileID: 8374872590517982531, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
@@ -7475,14 +7475,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfa4799c0f7fe314490f2ad50d3ed292, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthUI
-  playerHealth: {fileID: 0}
-  targetCanvas: {fileID: 0}
+  playerHealth: {fileID: 121974031}
+  targetCanvas: {fileID: 285755720}
   fullHeartSprite: {fileID: -4963210142512494626, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
   threeQuarterHeartSprite: {fileID: -2167671836831350981, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
   halfHeartSprite: {fileID: -8887245879941888783, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
   quarterHeartSprite: {fileID: -7966048051961644990, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
-  emptyHeartSprite: {fileID: -4963210142512494626, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
-  topLeftMargin: {x: 20, y: -76}
+  emptyHeartSprite: {fileID: 8374872590517982531, guid: dbd1870c63fb8c84f87994c15a1a7758, type: 3}
+  topLeftMargin: {x: 10, y: 0}
   heartSize: 42
   heartSpacing: 8
   flashDuration: 0.28

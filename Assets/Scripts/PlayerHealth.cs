@@ -33,6 +33,18 @@ public class PlayerHealth : MonoBehaviour
 
         NotifyHealthChanged(actualDelta);
 
+        if (actualDelta < -0.0001f)
+        {
+            CameraController2D camController = CameraController2D.Instance != null
+                ? CameraController2D.Instance
+                : FindFirstObjectByType<CameraController2D>();
+
+            if (camController != null)
+            {
+                camController.ShakeWrongAnswer();
+            }
+        }
+
         if (currentHealth <= 0.0001f)
         {
             currentHealth = 0f;

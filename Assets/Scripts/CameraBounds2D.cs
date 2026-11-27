@@ -11,10 +11,12 @@ public class CameraBounds2D : MonoBehaviour
     public bool lockY = false;
 
     private Camera cam;
+    private CameraController2D controller2D;
 
     private void Awake()
     {
         cam = GetComponent<Camera>();
+        controller2D = GetComponent<CameraController2D>();
         if (target == null)
         {
             GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
@@ -25,6 +27,7 @@ public class CameraBounds2D : MonoBehaviour
     private void LateUpdate()
     {
         if (target == null) return;
+        if (controller2D != null && controller2D.enabled) return;
 
         float halfHeight = cam != null && cam.orthographic ? cam.orthographicSize : 0f;
         float halfWidth = cam != null && cam.orthographic ? halfHeight * cam.aspect : 0f;
