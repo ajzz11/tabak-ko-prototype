@@ -1,0 +1,3551 @@
+fileFormatVersion: 2
+guid: cf728144b9d27d24da01d6fc799c0751
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6463743156292871169
+    second: Dappled Tree Canopy Shadow Overlay_0
+  - first:
+      213: 5136819119531004858
+    second: Dappled Tree Canopy Shadow Overlay_1
+  - first:
+      213: -5964971001321111478
+    second: Dappled Tree Canopy Shadow Overlay_2
+  - first:
+      213: -3441448238632947073
+    second: Dappled Tree Canopy Shadow Overlay_3
+  - first:
+      213: -5721415667625123916
+    second: Dappled Tree Canopy Shadow Overlay_4
+  - first:
+      213: -6484361017767146185
+    second: Dappled Tree Canopy Shadow Overlay_5
+  - first:
+      213: 3325662712066024030
+    second: Dappled Tree Canopy Shadow Overlay_6
+  - first:
+      213: 6461883408096294516
+    second: Dappled Tree Canopy Shadow Overlay_7
+  - first:
+      213: 5244765277881846267
+    second: Dappled Tree Canopy Shadow Overlay_8
+  - first:
+      213: -1648075938523585496
+    second: Dappled Tree Canopy Shadow Overlay_9
+  - first:
+      213: -6707375101550833371
+    second: Dappled Tree Canopy Shadow Overlay_10
+  - first:
+      213: -5878366274157168105
+    second: Dappled Tree Canopy Shadow Overlay_11
+  - first:
+      213: -1020386975053760435
+    second: Dappled Tree Canopy Shadow Overlay_12
+  - first:
+      213: -2352543914773437390
+    second: Dappled Tree Canopy Shadow Overlay_13
+  - first:
+      213: 572146578212381639
+    second: Dappled Tree Canopy Shadow Overlay_14
+  - first:
+      213: 2405715680154396498
+    second: Dappled Tree Canopy Shadow Overlay_15
+  - first:
+      213: -2499425736486879633
+    second: Dappled Tree Canopy Shadow Overlay_16
+  - first:
+      213: -8358602678981268974
+    second: Dappled Tree Canopy Shadow Overlay_17
+  - first:
+      213: -8317672252694542520
+    second: Dappled Tree Canopy Shadow Overlay_18
+  - first:
+      213: -3993944397430854749
+    second: Dappled Tree Canopy Shadow Overlay_19
+  - first:
+      213: 8863005704285347933
+    second: Dappled Tree Canopy Shadow Overlay_20
+  - first:
+      213: -5659252763199154295
+    second: Dappled Tree Canopy Shadow Overlay_21
+  - first:
+      213: -5620762232793992429
+    second: Dappled Tree Canopy Shadow Overlay_22
+  - first:
+      213: -8709666711179197209
+    second: Dappled Tree Canopy Shadow Overlay_23
+  - first:
+      213: -1627385952020190664
+    second: Dappled Tree Canopy Shadow Overlay_24
+  - first:
+      213: -4400679237201029880
+    second: Dappled Tree Canopy Shadow Overlay_25
+  - first:
+      213: -45230447072673400
+    second: Dappled Tree Canopy Shadow Overlay_26
+  - first:
+      213: -1569322245660048949
+    second: Dappled Tree Canopy Shadow Overlay_27
+  - first:
+      213: -5155411903733980848
+    second: Dappled Tree Canopy Shadow Overlay_28
+  - first:
+      213: 8936353196222112294
+    second: Dappled Tree Canopy Shadow Overlay_29
+  - first:
+      213: 3896629897086066330
+    second: Dappled Tree Canopy Shadow Overlay_30
+  - first:
+      213: -2139481759451335044
+    second: Dappled Tree Canopy Shadow Overlay_31
+  - first:
+      213: -2439635887181270699
+    second: Dappled Tree Canopy Shadow Overlay_32
+  - first:
+      213: -6818881414231331679
+    second: Dappled Tree Canopy Shadow Overlay_33
+  - first:
+      213: 8754369673211322221
+    second: Dappled Tree Canopy Shadow Overlay_34
+  - first:
+      213: 8343173645113549094
+    second: Dappled Tree Canopy Shadow Overlay_35
+  - first:
+      213: 1395715528711369609
+    second: Dappled Tree Canopy Shadow Overlay_36
+  - first:
+      213: -3363454442428802780
+    second: Dappled Tree Canopy Shadow Overlay_37
+  - first:
+      213: -8288936825978498430
+    second: Dappled Tree Canopy Shadow Overlay_38
+  - first:
+      213: 7999596312139798489
+    second: Dappled Tree Canopy Shadow Overlay_39
+  - first:
+      213: -1995574579885491464
+    second: Dappled Tree Canopy Shadow Overlay_40
+  - first:
+      213: -941785137665498625
+    second: Dappled Tree Canopy Shadow Overlay_41
+  - first:
+      213: -1127051471472025433
+    second: Dappled Tree Canopy Shadow Overlay_42
+  - first:
+      213: 8088563302478342186
+    second: Dappled Tree Canopy Shadow Overlay_43
+  - first:
+      213: -3315364508887215704
+    second: Dappled Tree Canopy Shadow Overlay_44
+  - first:
+      213: -4491524105133816248
+    second: Dappled Tree Canopy Shadow Overlay_45
+  - first:
+      213: -8406688953371359634
+    second: Dappled Tree Canopy Shadow Overlay_46
+  - first:
+      213: 2820507235823273613
+    second: Dappled Tree Canopy Shadow Overlay_47
+  - first:
+      213: -6055513782165774597
+    second: Dappled Tree Canopy Shadow Overlay_48
+  - first:
+      213: -2242387336611673582
+    second: Dappled Tree Canopy Shadow Overlay_49
+  - first:
+      213: 3097588502632149560
+    second: Dappled Tree Canopy Shadow Overlay_50
+  - first:
+      213: -8900664227505457476
+    second: Dappled Tree Canopy Shadow Overlay_51
+  - first:
+      213: 7014696105442935347
+    second: Dappled Tree Canopy Shadow Overlay_52
+  - first:
+      213: 6231683672259593530
+    second: Dappled Tree Canopy Shadow Overlay_53
+  - first:
+      213: 7337440157448009709
+    second: Dappled Tree Canopy Shadow Overlay_54
+  - first:
+      213: -2681819258673506385
+    second: Dappled Tree Canopy Shadow Overlay_55
+  - first:
+      213: -7490308051614120965
+    second: Dappled Tree Canopy Shadow Overlay_56
+  - first:
+      213: -3204387971883011343
+    second: Dappled Tree Canopy Shadow Overlay_57
+  - first:
+      213: 5197395014238177819
+    second: Dappled Tree Canopy Shadow Overlay_58
+  - first:
+      213: 5128122836310442897
+    second: Dappled Tree Canopy Shadow Overlay_59
+  - first:
+      213: -7234136278634168443
+    second: Dappled Tree Canopy Shadow Overlay_60
+  - first:
+      213: 3232099236896375810
+    second: Dappled Tree Canopy Shadow Overlay_61
+  - first:
+      213: -2236992756212105646
+    second: Dappled Tree Canopy Shadow Overlay_62
+  - first:
+      213: 8692774014585521616
+    second: Dappled Tree Canopy Shadow Overlay_63
+  - first:
+      213: 3787349107493869968
+    second: Dappled Tree Canopy Shadow Overlay_64
+  - first:
+      213: 6350018892390112839
+    second: Dappled Tree Canopy Shadow Overlay_65
+  - first:
+      213: -6203987305516606807
+    second: Dappled Tree Canopy Shadow Overlay_66
+  - first:
+      213: -6451513295147443732
+    second: Dappled Tree Canopy Shadow Overlay_67
+  - first:
+      213: -3564629897455306902
+    second: Dappled Tree Canopy Shadow Overlay_68
+  - first:
+      213: -3401280142397197694
+    second: Dappled Tree Canopy Shadow Overlay_69
+  - first:
+      213: 8577508290030646652
+    second: Dappled Tree Canopy Shadow Overlay_70
+  - first:
+      213: -5924394147693303055
+    second: Dappled Tree Canopy Shadow Overlay_71
+  - first:
+      213: 6899447512363729342
+    second: Dappled Tree Canopy Shadow Overlay_72
+  - first:
+      213: -7379301041193871507
+    second: Dappled Tree Canopy Shadow Overlay_73
+  - first:
+      213: 7016393413262627052
+    second: Dappled Tree Canopy Shadow Overlay_74
+  - first:
+      213: -665665868381711434
+    second: Dappled Tree Canopy Shadow Overlay_75
+  - first:
+      213: 2805885480861788978
+    second: Dappled Tree Canopy Shadow Overlay_76
+  - first:
+      213: -7595381359783730632
+    second: Dappled Tree Canopy Shadow Overlay_77
+  - first:
+      213: -8513234168010001241
+    second: Dappled Tree Canopy Shadow Overlay_78
+  - first:
+      213: -6622317318091012531
+    second: Dappled Tree Canopy Shadow Overlay_79
+  - first:
+      213: -8891711344986363761
+    second: Dappled Tree Canopy Shadow Overlay_80
+  - first:
+      213: -2754832350016815075
+    second: Dappled Tree Canopy Shadow Overlay_81
+  - first:
+      213: 6794691046195324101
+    second: Dappled Tree Canopy Shadow Overlay_82
+  - first:
+      213: -448757899295999890
+    second: Dappled Tree Canopy Shadow Overlay_83
+  - first:
+      213: -7756580945390261581
+    second: Dappled Tree Canopy Shadow Overlay_84
+  - first:
+      213: 7396488305959147804
+    second: Dappled Tree Canopy Shadow Overlay_85
+  - first:
+      213: -1773533178767203339
+    second: Dappled Tree Canopy Shadow Overlay_86
+  - first:
+      213: -3824260407794354338
+    second: Dappled Tree Canopy Shadow Overlay_87
+  - first:
+      213: -942393049831063610
+    second: Dappled Tree Canopy Shadow Overlay_88
+  - first:
+      213: 3977825528762993739
+    second: Dappled Tree Canopy Shadow Overlay_89
+  - first:
+      213: -2407944671733975110
+    second: Dappled Tree Canopy Shadow Overlay_90
+  - first:
+      213: -9014009764803544371
+    second: Dappled Tree Canopy Shadow Overlay_91
+  - first:
+      213: -3676601629119406817
+    second: Dappled Tree Canopy Shadow Overlay_92
+  - first:
+      213: 3009373082186174993
+    second: Dappled Tree Canopy Shadow Overlay_93
+  - first:
+      213: -3216537242610416545
+    second: Dappled Tree Canopy Shadow Overlay_94
+  - first:
+      213: 2974192253498704787
+    second: Dappled Tree Canopy Shadow Overlay_95
+  - first:
+      213: 4487970920617078116
+    second: Dappled Tree Canopy Shadow Overlay_96
+  - first:
+      213: -4588070695390404572
+    second: Dappled Tree Canopy Shadow Overlay_97
+  - first:
+      213: -5675718747855693949
+    second: Dappled Tree Canopy Shadow Overlay_98
+  - first:
+      213: -7609583703448843623
+    second: Dappled Tree Canopy Shadow Overlay_99
+  - first:
+      213: 6037745984018683459
+    second: Dappled Tree Canopy Shadow Overlay_100
+  - first:
+      213: -2691701301520660780
+    second: Dappled Tree Canopy Shadow Overlay_101
+  - first:
+      213: -5433675187190372662
+    second: Dappled Tree Canopy Shadow Overlay_102
+  - first:
+      213: 2988459867628293903
+    second: Dappled Tree Canopy Shadow Overlay_103
+  - first:
+      213: -21224943032129002
+    second: Dappled Tree Canopy Shadow Overlay_104
+  - first:
+      213: -4445676248219769325
+    second: Dappled Tree Canopy Shadow Overlay_105
+  - first:
+      213: -8550260142934531829
+    second: Dappled Tree Canopy Shadow Overlay_106
+  - first:
+      213: -6954985669166933727
+    second: Dappled Tree Canopy Shadow Overlay_107
+  - first:
+      213: 8678152284895205469
+    second: Dappled Tree Canopy Shadow Overlay_108
+  - first:
+      213: -6990604625178576567
+    second: Dappled Tree Canopy Shadow Overlay_109
+  - first:
+      213: 5296629223332584428
+    second: Dappled Tree Canopy Shadow Overlay_110
+  - first:
+      213: 7072888862881767969
+    second: Dappled Tree Canopy Shadow Overlay_111
+  - first:
+      213: 3579478561251106120
+    second: Dappled Tree Canopy Shadow Overlay_112
+  - first:
+      213: -5294100129632333725
+    second: Dappled Tree Canopy Shadow Overlay_113
+  - first:
+      213: 4086639118635130017
+    second: Dappled Tree Canopy Shadow Overlay_114
+  - first:
+      213: 5941481086833255997
+    second: Dappled Tree Canopy Shadow Overlay_115
+  - first:
+      213: -2172033334519564673
+    second: Dappled Tree Canopy Shadow Overlay_116
+  - first:
+      213: 7151285312336293625
+    second: Dappled Tree Canopy Shadow Overlay_117
+  - first:
+      213: -5687493094727620090
+    second: Dappled Tree Canopy Shadow Overlay_118
+  - first:
+      213: -7916892140175128536
+    second: Dappled Tree Canopy Shadow Overlay_119
+  - first:
+      213: 498799982789271330
+    second: Dappled Tree Canopy Shadow Overlay_120
+  - first:
+      213: -355023610758641358
+    second: Dappled Tree Canopy Shadow Overlay_121
+  - first:
+      213: 5410259260507089321
+    second: Dappled Tree Canopy Shadow Overlay_122
+  - first:
+      213: -7686542643348568661
+    second: Dappled Tree Canopy Shadow Overlay_123
+  - first:
+      213: 1846285258669235359
+    second: Dappled Tree Canopy Shadow Overlay_124
+  - first:
+      213: -7357934750412343109
+    second: Dappled Tree Canopy Shadow Overlay_125
+  - first:
+      213: -8910972063381559342
+    second: Dappled Tree Canopy Shadow Overlay_126
+  - first:
+      213: 1189457146209887138
+    second: Dappled Tree Canopy Shadow Overlay_127
+  - first:
+      213: 2657046213403448265
+    second: Dappled Tree Canopy Shadow Overlay_128
+  - first:
+      213: -2841357442046006316
+    second: Dappled Tree Canopy Shadow Overlay_129
+  - first:
+      213: 4460421915944370153
+    second: Dappled Tree Canopy Shadow Overlay_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1672
+        height: 677
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104e23e7724d3b950800000000000000
+      internalID: 6463743156292871169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 666
+        width: 375
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3941fe5c5a94740800000000000000
+      internalID: 5136819119531004858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_2
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 690
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40cfb26a7a283da0800000000000000
+      internalID: -5964971001321111478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_3
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 688
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72b36f7f058d30d0800000000000000
+      internalID: -3441448238632947073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_4
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 713
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf99de73c27990b0800000000000000
+      internalID: -5721415667625123916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_5
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 668
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d499c820ce206a0800000000000000
+      internalID: -6484361017767146185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 664
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e522573dd90272e20800000000000000
+      internalID: 3325662712066024030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_7
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 655
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476f19f19b83da950800000000000000
+      internalID: 6461883408096294516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_8
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 670
+        width: 90
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf943767b3629c840800000000000000
+      internalID: 5244765277881846267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_9
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 697
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824ee617aabd029e0800000000000000
+      internalID: -1648075938523585496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_10
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 719
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52153c0e1ed9ae2a0800000000000000
+      internalID: -6707375101550833371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_11
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 678
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ab931c409db6ea0800000000000000
+      internalID: -5878366274157168105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d483c72d37bd6d1f0800000000000000
+      internalID: -1020386975053760435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_13
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 666
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2342c6916c51a5fd0800000000000000
+      internalID: -2352543914773437390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_14
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 721
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3edc1184ca0f700800000000000000
+      internalID: 572146578212381639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_15
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 697
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257a0324aa1d26120800000000000000
+      internalID: 2405715680154396498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_16
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 780
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6efa320981405dd0800000000000000
+      internalID: -2499425736486879633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_17
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 735
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a61b43627400c80800000000000000
+      internalID: -8358602678981268974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_18
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 778
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847c404b721b19c80800000000000000
+      internalID: -8317672252694542520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_19
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 676
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abe87a3bb8a298c0800000000000000
+      internalID: -3993944397430854749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_20
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 666
+        width: 53
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d506036dab8bffa70800000000000000
+      internalID: 8863005704285347933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_21
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 768
+        width: 95
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987dd5b889b4671b0800000000000000
+      internalID: -5659252763199154295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_22
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 680
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313f163878a0ff1b0800000000000000
+      internalID: -5620762232793992429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_23
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 719
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e48e10a54c012780800000000000000
+      internalID: -8709666711179197209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_24
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 766
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a2061591d5a69e0800000000000000
+      internalID: -1627385952020190664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_25
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 672
+        width: 43
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8051230bc85ade2c0800000000000000
+      internalID: -4400679237201029880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_26
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 759
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8818335e52f4f5ff0800000000000000
+      internalID: -45230447072673400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_27
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 745
+        width: 81
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc180517bb5a83ae0800000000000000
+      internalID: -1569322245660048949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_28
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 635
+        width: 135
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051ad17203c4478b0800000000000000
+      internalID: -5155411903733980848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_29
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 697
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622ee3892ed440c70800000000000000
+      internalID: 8936353196222112294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_30
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 775
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e5bf40f3c931630800000000000000
+      internalID: 3896629897086066330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_31
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 795
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76b97cdca80f42e0800000000000000
+      internalID: -2139481759451335044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_32
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 757
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551f34b161ca42ed0800000000000000
+      internalID: -2439635887181270699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_33
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 735
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac6a335b777e51a0800000000000000
+      internalID: -6818881414231331679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_34
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 670
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f963cc5d4cd7970800000000000000
+      internalID: 8754369673211322221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_35
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 774
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621e468e938e8c370800000000000000
+      internalID: 8343173645113549094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_36
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 718
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9837658e0e39e5310800000000000000
+      internalID: 1395715528711369609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_37
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 711
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42952d4410c9251d0800000000000000
+      internalID: -3363454442428802780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_38
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 761
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282d5e99fd7c7fc80800000000000000
+      internalID: -8288936825978498430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_39
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 733
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d71e935676440f60800000000000000
+      internalID: 7999596312139798489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_40
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 762
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa302b1e7b4e44e0800000000000000
+      internalID: -1995574579885491464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_41
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 697
+        width: 39
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1a4b6386b1ee2f0800000000000000
+      internalID: -941785137665498625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_42
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 707
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0245778a8eb50f0800000000000000
+      internalID: -1127051471472025433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_43
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 697
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a286b73f779504070800000000000000
+      internalID: 8088563302478342186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_44
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 802
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a117d27b857df1d0800000000000000
+      internalID: -3315364508887215704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_45
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 737
+        width: 28
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846056d9f96eaa1c0800000000000000
+      internalID: -4491524105133816248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_46
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 808
+        width: 34
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66891dffe0755b80800000000000000
+      internalID: -8406688953371359634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_47
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 700
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d864aa52364742720800000000000000
+      internalID: 2820507235823273613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_48
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 761
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfed6817c4e76fba0800000000000000
+      internalID: -6055513782165774597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_49
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 784
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a4d68199071e0e0800000000000000
+      internalID: -2242387336611673582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_50
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 761
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83239b7d458dcfa20800000000000000
+      internalID: 3097588502632149560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_51
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 753
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6b286fa0d7a7480800000000000000
+      internalID: -8900664227505457476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_52
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 703
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3320e3441f4395160800000000000000
+      internalID: 7014696105442935347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_53
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 751
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3582a578436b7650800000000000000
+      internalID: 6231683672259593530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_54
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 664
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7ff51a2f2d3d560800000000000000
+      internalID: 7337440157448009709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_55
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 692
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7d6f6d79348cad0800000000000000
+      internalID: -2681819258673506385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_56
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 721
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3ca4d23841d0890800000000000000
+      internalID: -7490308051614120965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_57
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 749
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2f06dfd1ab783d0800000000000000
+      internalID: -3204387971883011343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_58
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 745
+        width: 74
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a8d0d7a3bd02840800000000000000
+      internalID: 5197395014238177819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_59
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 656
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1934ad6bc80ca2740800000000000000
+      internalID: 5128122836310442897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_60
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 790
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f7e37f16f2b9b90800000000000000
+      internalID: -7234136278634168443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_61
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 736
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204050ea129badc20800000000000000
+      internalID: 3232099236896375810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_62
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 656
+        width: 43
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25efad8b0fa94f0e0800000000000000
+      internalID: -2236992756212105646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_63
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 709
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5cd14f8efe2a870800000000000000
+      internalID: 8692774014585521616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_64
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 796
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099909072fd5f8430800000000000000
+      internalID: 3787349107493869968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_65
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 648
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e9eede98ccf1850800000000000000
+      internalID: 6350018892390112839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_66
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 677
+        width: 86
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa56af6a6207e9a0800000000000000
+      internalID: -6203987305516606807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_67
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 817
+        width: 17
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9d603f6de9776a0800000000000000
+      internalID: -6451513295147443732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_68
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 788
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6770769ef3e78ec0800000000000000
+      internalID: -3564629897455306902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_69
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 697
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28233d23bb93cc0d0800000000000000
+      internalID: -3401280142397197694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_70
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 800
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75be3d185e690770800000000000000
+      internalID: 8577508290030646652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_71
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 711
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa665559e258cda0800000000000000
+      internalID: -5924394147693303055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_72
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 684
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb184e825f2cfbf50800000000000000
+      internalID: 6899447512363729342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_73
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 672
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6718fcdcc4779990800000000000000
+      internalID: -7379301041193871507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_74
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 784
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0d8e982ac3f5160800000000000000
+      internalID: 7016393413262627052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_75
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 678
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b391086b6413c6f0800000000000000
+      internalID: -665665868381711434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_76
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 733
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b61378af180f620800000000000000
+      internalID: 2805885480861788978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_77
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 778
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832a77435e8c79690800000000000000
+      internalID: -7595381359783730632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_78
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 709
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4bb0611aaead980800000000000000
+      internalID: -8513234168010001241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_79
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 790
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4684495c7dc814a0800000000000000
+      internalID: -6622317318091012531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_80
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 664
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88e6cc54ab4a9480800000000000000
+      internalID: -8891711344986363761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_81
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 778
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d104e79c29ed4c9d0800000000000000
+      internalID: -2754832350016815075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_82
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 719
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4eff6b1879b4e50800000000000000
+      internalID: 6794691046195324101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_83
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 729
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68bf467111b5c9f0800000000000000
+      internalID: -448757899295999890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_84
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 630
+        width: 105
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba237ee9b61b5490800000000000000
+      internalID: -7756580945390261581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_85
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 715
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19960e0dea95a660800000000000000
+      internalID: 7396488305959147804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_86
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 664
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3263278f42367e0800000000000000
+      internalID: -1773533178767203339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_87
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 754
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57b3d0cb6f7deac0800000000000000
+      internalID: -3824260407794354338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_88
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 782
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfb502a382fbe2f0800000000000000
+      internalID: -942393049831063610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_89
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 768
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c06643e33143730800000000000000
+      internalID: 3977825528762993739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_90
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 743
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab770823413459ed0800000000000000
+      internalID: -2407944671733975110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_91
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 664
+        width: 389
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca7bfe80edc7e280800000000000000
+      internalID: -9014009764803544371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_92
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 755
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d17bb3c461afcc0800000000000000
+      internalID: -3676601629119406817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_93
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 666
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1125458bfd073c920800000000000000
+      internalID: 3009373082186174993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_94
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 713
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5444677b609c53d0800000000000000
+      internalID: -3216537242610416545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_95
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 717
+        width: 94
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393428bb814764920800000000000000
+      internalID: 2974192253498704787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_96
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 713
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46de9a526c9784e30800000000000000
+      internalID: 4487970920617078116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_97
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 776
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42020ecd206e350c0800000000000000
+      internalID: -4588070695390404572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_98
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 660
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387590dbedbcb31b0800000000000000
+      internalID: -5675718747855693949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_99
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 680
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a845360f3556690800000000000000
+      internalID: -7609583703448843623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_100
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 662
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346997dabf16ac350800000000000000
+      internalID: 6037745984018683459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_101
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 660
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d687617de725aad0800000000000000
+      internalID: -2691701301520660780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_102
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 719
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6e9a2c435b794b0800000000000000
+      internalID: -5433675187190372662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_103
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 678
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fce738a64297920800000000000000
+      internalID: 2988459867628293903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_104
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 660
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a213ad60894bff0800000000000000
+      internalID: -21224943032129002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_105
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 712
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3162876a109cd42c0800000000000000
+      internalID: -4445676248219769325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_106
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 644
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01e43383bf575980800000000000000
+      internalID: -8550260142934531829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_107
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 737
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1295f5b026dea7f90800000000000000
+      internalID: -6954985669166933727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_108
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 713
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d585ce7368dfe6870800000000000000
+      internalID: 8678152284895205469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_109
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 663
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949370791226cfe90800000000000000
+      internalID: -6990604625178576567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_110
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 743
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb11b34738618940800000000000000
+      internalID: 5296629223332584428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_111
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 749
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12262ef62f2f72260800000000000000
+      internalID: 7072888862881767969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_112
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 729
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d9f7c59ccdca130800000000000000
+      internalID: 3579478561251106120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_113
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 708
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3605aef3bf39786b0800000000000000
+      internalID: -5294100129632333725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_114
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 737
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac567f50a8a6b830800000000000000
+      internalID: 4086639118635130017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_115
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 711
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36e564b191647250800000000000000
+      internalID: 5941481086833255997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_116
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 680
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7677afa0336bd1e0800000000000000
+      internalID: -2172033334519564673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_117
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 685
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fee5493a187e3360800000000000000
+      internalID: 7151285312336293625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_118
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 654
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ae54af927f111b0800000000000000
+      internalID: -5687493094727620090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_119
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 615
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82887c34b8c812290800000000000000
+      internalID: -7916892140175128536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_120
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 555
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f102c01f71ce600800000000000000
+      internalID: 498799982789271330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_121
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 518
+        width: 45
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239cad138e3b21bf0800000000000000
+      internalID: -355023610758641358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_122
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 434
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9ea45f12a151b40800000000000000
+      internalID: 5410259260507089321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_123
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 445
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba50150e03ae35590800000000000000
+      internalID: -7686542643348568661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_124
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c150529a25f9910800000000000000
+      internalID: 1846285258669235359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_125
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 380
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb87b29145d53e990800000000000000
+      internalID: -7357934750412343109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 349
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d766b6ee1ed55480800000000000000
+      internalID: -8910972063381559342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_127
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 158
+        width: 282
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3e363f8fcc18010800000000000000
+      internalID: 1189457146209887138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_128
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 315
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c395b51479bfd420800000000000000
+      internalID: 2657046213403448265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_129
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 263
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db6feae5787198d0800000000000000
+      internalID: -2841357442046006316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled Tree Canopy Shadow Overlay_130
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 194
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef3b38a91a96ed30800000000000000
+      internalID: 4460421915944370153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dappled Tree Canopy Shadow Overlay_0: 6463743156292871169
+      Dappled Tree Canopy Shadow Overlay_1: 5136819119531004858
+      Dappled Tree Canopy Shadow Overlay_10: -6707375101550833371
+      Dappled Tree Canopy Shadow Overlay_100: 6037745984018683459
+      Dappled Tree Canopy Shadow Overlay_101: -2691701301520660780
+      Dappled Tree Canopy Shadow Overlay_102: -5433675187190372662
+      Dappled Tree Canopy Shadow Overlay_103: 2988459867628293903
+      Dappled Tree Canopy Shadow Overlay_104: -21224943032129002
+      Dappled Tree Canopy Shadow Overlay_105: -4445676248219769325
+      Dappled Tree Canopy Shadow Overlay_106: -8550260142934531829
+      Dappled Tree Canopy Shadow Overlay_107: -6954985669166933727
+      Dappled Tree Canopy Shadow Overlay_108: 8678152284895205469
+      Dappled Tree Canopy Shadow Overlay_109: -6990604625178576567
+      Dappled Tree Canopy Shadow Overlay_11: -5878366274157168105
+      Dappled Tree Canopy Shadow Overlay_110: 5296629223332584428
+      Dappled Tree Canopy Shadow Overlay_111: 7072888862881767969
+      Dappled Tree Canopy Shadow Overlay_112: 3579478561251106120
+      Dappled Tree Canopy Shadow Overlay_113: -5294100129632333725
+      Dappled Tree Canopy Shadow Overlay_114: 4086639118635130017
+      Dappled Tree Canopy Shadow Overlay_115: 5941481086833255997
+      Dappled Tree Canopy Shadow Overlay_116: -2172033334519564673
+      Dappled Tree Canopy Shadow Overlay_117: 7151285312336293625
+      Dappled Tree Canopy Shadow Overlay_118: -5687493094727620090
+      Dappled Tree Canopy Shadow Overlay_119: -7916892140175128536
+      Dappled Tree Canopy Shadow Overlay_12: -1020386975053760435
+      Dappled Tree Canopy Shadow Overlay_120: 498799982789271330
+      Dappled Tree Canopy Shadow Overlay_121: -355023610758641358
+      Dappled Tree Canopy Shadow Overlay_122: 5410259260507089321
+      Dappled Tree Canopy Shadow Overlay_123: -7686542643348568661
+      Dappled Tree Canopy Shadow Overlay_124: 1846285258669235359
+      Dappled Tree Canopy Shadow Overlay_125: -7357934750412343109
+      Dappled Tree Canopy Shadow Overlay_126: -8910972063381559342
+      Dappled Tree Canopy Shadow Overlay_127: 1189457146209887138
+      Dappled Tree Canopy Shadow Overlay_128: 2657046213403448265
+      Dappled Tree Canopy Shadow Overlay_129: -2841357442046006316
+      Dappled Tree Canopy Shadow Overlay_13: -2352543914773437390
+      Dappled Tree Canopy Shadow Overlay_130: 4460421915944370153
+      Dappled Tree Canopy Shadow Overlay_14: 572146578212381639
+      Dappled Tree Canopy Shadow Overlay_15: 2405715680154396498
+      Dappled Tree Canopy Shadow Overlay_16: -2499425736486879633
+      Dappled Tree Canopy Shadow Overlay_17: -8358602678981268974
+      Dappled Tree Canopy Shadow Overlay_18: -8317672252694542520
+      Dappled Tree Canopy Shadow Overlay_19: -3993944397430854749
+      Dappled Tree Canopy Shadow Overlay_2: -5964971001321111478
+      Dappled Tree Canopy Shadow Overlay_20: 8863005704285347933
+      Dappled Tree Canopy Shadow Overlay_21: -5659252763199154295
+      Dappled Tree Canopy Shadow Overlay_22: -5620762232793992429
+      Dappled Tree Canopy Shadow Overlay_23: -8709666711179197209
+      Dappled Tree Canopy Shadow Overlay_24: -1627385952020190664
+      Dappled Tree Canopy Shadow Overlay_25: -4400679237201029880
+      Dappled Tree Canopy Shadow Overlay_26: -45230447072673400
+      Dappled Tree Canopy Shadow Overlay_27: -1569322245660048949
+      Dappled Tree Canopy Shadow Overlay_28: -5155411903733980848
+      Dappled Tree Canopy Shadow Overlay_29: 8936353196222112294
+      Dappled Tree Canopy Shadow Overlay_3: -3441448238632947073
+      Dappled Tree Canopy Shadow Overlay_30: 3896629897086066330
+      Dappled Tree Canopy Shadow Overlay_31: -2139481759451335044
+      Dappled Tree Canopy Shadow Overlay_32: -2439635887181270699
+      Dappled Tree Canopy Shadow Overlay_33: -6818881414231331679
+      Dappled Tree Canopy Shadow Overlay_34: 8754369673211322221
+      Dappled Tree Canopy Shadow Overlay_35: 8343173645113549094
+      Dappled Tree Canopy Shadow Overlay_36: 1395715528711369609
+      Dappled Tree Canopy Shadow Overlay_37: -3363454442428802780
+      Dappled Tree Canopy Shadow Overlay_38: -8288936825978498430
+      Dappled Tree Canopy Shadow Overlay_39: 7999596312139798489
+      Dappled Tree Canopy Shadow Overlay_4: -5721415667625123916
+      Dappled Tree Canopy Shadow Overlay_40: -1995574579885491464
+      Dappled Tree Canopy Shadow Overlay_41: -941785137665498625
+      Dappled Tree Canopy Shadow Overlay_42: -1127051471472025433
+      Dappled Tree Canopy Shadow Overlay_43: 8088563302478342186
+      Dappled Tree Canopy Shadow Overlay_44: -3315364508887215704
+      Dappled Tree Canopy Shadow Overlay_45: -4491524105133816248
+      Dappled Tree Canopy Shadow Overlay_46: -8406688953371359634
+      Dappled Tree Canopy Shadow Overlay_47: 2820507235823273613
+      Dappled Tree Canopy Shadow Overlay_48: -6055513782165774597
+      Dappled Tree Canopy Shadow Overlay_49: -2242387336611673582
+      Dappled Tree Canopy Shadow Overlay_5: -6484361017767146185
+      Dappled Tree Canopy Shadow Overlay_50: 3097588502632149560
+      Dappled Tree Canopy Shadow Overlay_51: -8900664227505457476
+      Dappled Tree Canopy Shadow Overlay_52: 7014696105442935347
+      Dappled Tree Canopy Shadow Overlay_53: 6231683672259593530
+      Dappled Tree Canopy Shadow Overlay_54: 7337440157448009709
+      Dappled Tree Canopy Shadow Overlay_55: -2681819258673506385
+      Dappled Tree Canopy Shadow Overlay_56: -7490308051614120965
+      Dappled Tree Canopy Shadow Overlay_57: -3204387971883011343
+      Dappled Tree Canopy Shadow Overlay_58: 5197395014238177819
+      Dappled Tree Canopy Shadow Overlay_59: 5128122836310442897
+      Dappled Tree Canopy Shadow Overlay_6: 3325662712066024030
+      Dappled Tree Canopy Shadow Overlay_60: -7234136278634168443
+      Dappled Tree Canopy Shadow Overlay_61: 3232099236896375810
+      Dappled Tree Canopy Shadow Overlay_62: -2236992756212105646
+      Dappled Tree Canopy Shadow Overlay_63: 8692774014585521616
+      Dappled Tree Canopy Shadow Overlay_64: 3787349107493869968
+      Dappled Tree Canopy Shadow Overlay_65: 6350018892390112839
+      Dappled Tree Canopy Shadow Overlay_66: -6203987305516606807
+      Dappled Tree Canopy Shadow Overlay_67: -6451513295147443732
+      Dappled Tree Canopy Shadow Overlay_68: -3564629897455306902
+      Dappled Tree Canopy Shadow Overlay_69: -3401280142397197694
+      Dappled Tree Canopy Shadow Overlay_7: 6461883408096294516
+      Dappled Tree Canopy Shadow Overlay_70: 8577508290030646652
+      Dappled Tree Canopy Shadow Overlay_71: -5924394147693303055
+      Dappled Tree Canopy Shadow Overlay_72: 6899447512363729342
+      Dappled Tree Canopy Shadow Overlay_73: -7379301041193871507
+      Dappled Tree Canopy Shadow Overlay_74: 7016393413262627052
+      Dappled Tree Canopy Shadow Overlay_75: -665665868381711434
+      Dappled Tree Canopy Shadow Overlay_76: 2805885480861788978
+      Dappled Tree Canopy Shadow Overlay_77: -7595381359783730632
+      Dappled Tree Canopy Shadow Overlay_78: -8513234168010001241
+      Dappled Tree Canopy Shadow Overlay_79: -6622317318091012531
+      Dappled Tree Canopy Shadow Overlay_8: 5244765277881846267
+      Dappled Tree Canopy Shadow Overlay_80: -8891711344986363761
+      Dappled Tree Canopy Shadow Overlay_81: -2754832350016815075
+      Dappled Tree Canopy Shadow Overlay_82: 6794691046195324101
+      Dappled Tree Canopy Shadow Overlay_83: -448757899295999890
+      Dappled Tree Canopy Shadow Overlay_84: -7756580945390261581
+      Dappled Tree Canopy Shadow Overlay_85: 7396488305959147804
+      Dappled Tree Canopy Shadow Overlay_86: -1773533178767203339
+      Dappled Tree Canopy Shadow Overlay_87: -3824260407794354338
+      Dappled Tree Canopy Shadow Overlay_88: -942393049831063610
+      Dappled Tree Canopy Shadow Overlay_89: 3977825528762993739
+      Dappled Tree Canopy Shadow Overlay_9: -1648075938523585496
+      Dappled Tree Canopy Shadow Overlay_90: -2407944671733975110
+      Dappled Tree Canopy Shadow Overlay_91: -9014009764803544371
+      Dappled Tree Canopy Shadow Overlay_92: -3676601629119406817
+      Dappled Tree Canopy Shadow Overlay_93: 3009373082186174993
+      Dappled Tree Canopy Shadow Overlay_94: -3216537242610416545
+      Dappled Tree Canopy Shadow Overlay_95: 2974192253498704787
+      Dappled Tree Canopy Shadow Overlay_96: 4487970920617078116
+      Dappled Tree Canopy Shadow Overlay_97: -4588070695390404572
+      Dappled Tree Canopy Shadow Overlay_98: -5675718747855693949
+      Dappled Tree Canopy Shadow Overlay_99: -7609583703448843623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

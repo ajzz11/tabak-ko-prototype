@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: sky
+    uniqueID: 3008455831
+    locked: 0
+  - name: clouds
+    uniqueID: 4269209471
+    locked: 0
+  - name: mayon
+    uniqueID: 3153165901
+    locked: 0
+  - name: far mt
+    uniqueID: 1060816363
+    locked: 0
+  - name: far tree 1
+    uniqueID: 2412437271
+    locked: 0
+  - name: far tree 2
+    uniqueID: 42333489
+    locked: 0
+  - name: filter
+    uniqueID: 2555755205
+    locked: 0
+  - name: tree per
+    uniqueID: 4206480055
+    locked: 0
+  - name: pereperals
+    uniqueID: 2770852663
+    locked: 0
+  - name: kudal
+    uniqueID: 315057567
+    locked: 0
+  - name: MidGround
+    uniqueID: 1997926371
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Foreground 1
+    uniqueID: 1145614913
+    locked: 0
+  - name: Foreground 2
+    uniqueID: 420734209
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

@@ -1,0 +1,1783 @@
+fileFormatVersion: 2
+guid: fc60ea57ed5f43f4189ba07c4ccf6261
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6964429110607278410
+    second: Dappled White Leaf Shadow Overlay_0
+  - first:
+      213: 8816347267763984850
+    second: Dappled White Leaf Shadow Overlay_1
+  - first:
+      213: 8008542568597862523
+    second: Dappled White Leaf Shadow Overlay_2
+  - first:
+      213: 5026019743403365906
+    second: Dappled White Leaf Shadow Overlay_3
+  - first:
+      213: 1144140460920674742
+    second: Dappled White Leaf Shadow Overlay_4
+  - first:
+      213: 663840119298040154
+    second: Dappled White Leaf Shadow Overlay_5
+  - first:
+      213: 8833303010330319815
+    second: Dappled White Leaf Shadow Overlay_6
+  - first:
+      213: -8776731651511767641
+    second: Dappled White Leaf Shadow Overlay_7
+  - first:
+      213: -5707898851314729588
+    second: Dappled White Leaf Shadow Overlay_8
+  - first:
+      213: 267765600736163389
+    second: Dappled White Leaf Shadow Overlay_9
+  - first:
+      213: 7895179135754682147
+    second: Dappled White Leaf Shadow Overlay_10
+  - first:
+      213: -6194426653080768407
+    second: Dappled White Leaf Shadow Overlay_11
+  - first:
+      213: 2593206998700466200
+    second: Dappled White Leaf Shadow Overlay_12
+  - first:
+      213: 2855440259105072744
+    second: Dappled White Leaf Shadow Overlay_13
+  - first:
+      213: -8795939142067845672
+    second: Dappled White Leaf Shadow Overlay_14
+  - first:
+      213: -8742449157855421025
+    second: Dappled White Leaf Shadow Overlay_15
+  - first:
+      213: 7441542238422408328
+    second: Dappled White Leaf Shadow Overlay_16
+  - first:
+      213: -8978070217365757644
+    second: Dappled White Leaf Shadow Overlay_17
+  - first:
+      213: -223130133308610712
+    second: Dappled White Leaf Shadow Overlay_18
+  - first:
+      213: 1218316676879029770
+    second: Dappled White Leaf Shadow Overlay_19
+  - first:
+      213: -1715625336305389572
+    second: Dappled White Leaf Shadow Overlay_20
+  - first:
+      213: 3237147835891706758
+    second: Dappled White Leaf Shadow Overlay_21
+  - first:
+      213: -537911872477367630
+    second: Dappled White Leaf Shadow Overlay_22
+  - first:
+      213: 2286125618608105144
+    second: Dappled White Leaf Shadow Overlay_23
+  - first:
+      213: -3809886135570310681
+    second: Dappled White Leaf Shadow Overlay_24
+  - first:
+      213: -1918534806939955323
+    second: Dappled White Leaf Shadow Overlay_25
+  - first:
+      213: 4141631568000928653
+    second: Dappled White Leaf Shadow Overlay_26
+  - first:
+      213: -1390455558279919970
+    second: Dappled White Leaf Shadow Overlay_27
+  - first:
+      213: -4042753799251229209
+    second: Dappled White Leaf Shadow Overlay_28
+  - first:
+      213: 5820287881126390389
+    second: Dappled White Leaf Shadow Overlay_29
+  - first:
+      213: -5315688575054342420
+    second: Dappled White Leaf Shadow Overlay_30
+  - first:
+      213: 5144490354313175393
+    second: Dappled White Leaf Shadow Overlay_31
+  - first:
+      213: -8764855149480547488
+    second: Dappled White Leaf Shadow Overlay_32
+  - first:
+      213: 5072819044110257589
+    second: Dappled White Leaf Shadow Overlay_33
+  - first:
+      213: 8376041646743112016
+    second: Dappled White Leaf Shadow Overlay_34
+  - first:
+      213: 2358191805620057945
+    second: Dappled White Leaf Shadow Overlay_35
+  - first:
+      213: 6292938534478617795
+    second: Dappled White Leaf Shadow Overlay_36
+  - first:
+      213: 3580296111765806278
+    second: Dappled White Leaf Shadow Overlay_37
+  - first:
+      213: -961186589106084022
+    second: Dappled White Leaf Shadow Overlay_38
+  - first:
+      213: -9207069521315849131
+    second: Dappled White Leaf Shadow Overlay_39
+  - first:
+      213: 4668417348339564350
+    second: Dappled White Leaf Shadow Overlay_40
+  - first:
+      213: -4548092640362889850
+    second: Dappled White Leaf Shadow Overlay_41
+  - first:
+      213: -6696216456054667545
+    second: Dappled White Leaf Shadow Overlay_42
+  - first:
+      213: -5339308277961909761
+    second: Dappled White Leaf Shadow Overlay_43
+  - first:
+      213: 4954116038072738832
+    second: Dappled White Leaf Shadow Overlay_44
+  - first:
+      213: -8015810069687715457
+    second: Dappled White Leaf Shadow Overlay_45
+  - first:
+      213: -1315453771756785481
+    second: Dappled White Leaf Shadow Overlay_46
+  - first:
+      213: 645673116526866555
+    second: Dappled White Leaf Shadow Overlay_47
+  - first:
+      213: 4407516065273713113
+    second: Dappled White Leaf Shadow Overlay_48
+  - first:
+      213: 7623799862239624302
+    second: Dappled White Leaf Shadow Overlay_49
+  - first:
+      213: 9161173446429100258
+    second: Dappled White Leaf Shadow Overlay_50
+  - first:
+      213: 5965197887668557090
+    second: Dappled White Leaf Shadow Overlay_51
+  - first:
+      213: -7932013830885124189
+    second: Dappled White Leaf Shadow Overlay_52
+  - first:
+      213: 7895934669911654007
+    second: Dappled White Leaf Shadow Overlay_53
+  - first:
+      213: 3298402608038087039
+    second: Dappled White Leaf Shadow Overlay_54
+  - first:
+      213: 8521662235542600760
+    second: Dappled White Leaf Shadow Overlay_55
+  - first:
+      213: 1001546253891821503
+    second: Dappled White Leaf Shadow Overlay_56
+  - first:
+      213: 5077433012958487230
+    second: Dappled White Leaf Shadow Overlay_57
+  - first:
+      213: -6577771188379377003
+    second: Dappled White Leaf Shadow Overlay_58
+  - first:
+      213: 8712907116193491534
+    second: Dappled White Leaf Shadow Overlay_59
+  - first:
+      213: -5053236160728948113
+    second: Dappled White Leaf Shadow Overlay_60
+  - first:
+      213: 4433544780968793338
+    second: Dappled White Leaf Shadow Overlay_61
+  - first:
+      213: -6962289196810314313
+    second: Dappled White Leaf Shadow Overlay_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1511
+        height: 1018
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be0dde7f90695f90800000000000000
+      internalID: -6964429110607278410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_1
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1019
+        width: 16
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9de870125f95a70800000000000000
+      internalID: 8816347267763984850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_2
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 1009
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78bed9f80f042f60800000000000000
+      internalID: 8008542568597862523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_3
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1015
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21658afd35200c540800000000000000
+      internalID: 5026019743403365906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 999
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b91452ffadc0ef00800000000000000
+      internalID: 1144140460920674742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_5
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 973
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51a962421f663900800000000000000
+      internalID: 663840119298040154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_6
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 903
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb902c7942369a70800000000000000
+      internalID: 8833303010330319815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 917
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ada6b66019c23680800000000000000
+      internalID: -8776731651511767641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 891
+        width: 47
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d76898c3879c0b0800000000000000
+      internalID: -5707898851314729588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_9
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 607
+        width: 201
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36b2fa256b47b300800000000000000
+      internalID: 267765600736163389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_10
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 727
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fbbb0f79f419d60800000000000000
+      internalID: 7895179135754682147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_11
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 724
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960b8eb47c9f80aa0800000000000000
+      internalID: -6194426653080768407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_12
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 735
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8102992a60cecf320800000000000000
+      internalID: 2593206998700466200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_13
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 661
+        width: 43
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866ae4179cf80a720800000000000000
+      internalID: 2855440259105072744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_14
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 710
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5871304fb8ee580800000000000000
+      internalID: -8795939142067845672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_15
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 677
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d5d177fc49ca680800000000000000
+      internalID: -8742449157855421025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_16
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 623
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c9b362d3ba54760800000000000000
+      internalID: 7441542238422408328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_17
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 614
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431666584bc776380800000000000000
+      internalID: -8978070217365757644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_18
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 603
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8676471735847ecf0800000000000000
+      internalID: -223130133308610712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 598
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a061f4d009458e010800000000000000
+      internalID: 1218316676879029770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 591
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff6bdda8dfd038e0800000000000000
+      internalID: -1715625336305389572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_21
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 543
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68befbb3ec8acec20800000000000000
+      internalID: 3237147835891706758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_22
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 459
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b275808004f888f0800000000000000
+      internalID: -537911872477367630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_23
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 519
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b66e014323f9bf10800000000000000
+      internalID: 2286125618608105144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_24
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 481
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e955aeceb0902bc0800000000000000
+      internalID: -3809886135570310681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_25
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 364
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f0f1702ceff55e0800000000000000
+      internalID: -1918534806939955323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_26
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 391
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b4d31c7f70a7930800000000000000
+      internalID: 4141631568000928653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_27
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 277
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9602c4690c14bce0800000000000000
+      internalID: -1390455558279919970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_28
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 335
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e50549c6d045e7c0800000000000000
+      internalID: -4042753799251229209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_29
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 183
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57aac0d9df0d5c050800000000000000
+      internalID: 5820287881126390389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_30
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 177
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6984b9761ea36b0800000000000000
+      internalID: -5315688575054342420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_31
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 149
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161a24778b6e46740800000000000000
+      internalID: 5144490354313175393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_32
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 145
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b65730eaafc5680800000000000000
+      internalID: -8764855149480547488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_33
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 111
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd470e2b06466640800000000000000
+      internalID: 5072819044110257589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_34
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 141
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0594002ef7dad3470800000000000000
+      internalID: 8376041646743112016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_35
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 163
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9577836f3faf9b020800000000000000
+      internalID: 2358191805620057945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_36
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 149
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc17f47142055750800000000000000
+      internalID: 6292938534478617795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 147
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc538c2854cfa130800000000000000
+      internalID: 3580296111765806278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_38
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 133
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a476679c3ed29a2f0800000000000000
+      internalID: -961186589106084022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_39
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 145
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c94af2d0be93080800000000000000
+      internalID: -9207069521315849131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_40
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 136
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ffc0f08dc89c040800000000000000
+      internalID: 4668417348339564350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_41
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 133
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68df99527dde1e0c0800000000000000
+      internalID: -4548092640362889850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_42
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 127
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e68cbd7c924213a0800000000000000
+      internalID: -6696216456054667545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_43
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 127
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff917c9f867f6e5b0800000000000000
+      internalID: -5339308277961909761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_44
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 133
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0142461e94e80c440800000000000000
+      internalID: 4954116038072738832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_45
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 135
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79b341163f12c090800000000000000
+      internalID: -8015810069687715457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_46
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 135
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b03dff93c19ebde0800000000000000
+      internalID: -1315453771756785481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_47
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 131
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b707a9f4744e5f800800000000000000
+      internalID: 645673116526866555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_48
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 111
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d197746284aa2d30800000000000000
+      internalID: 4407516065273713113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_49
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 117
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cf673059d2dc960800000000000000
+      internalID: 7623799862239624302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_50
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 111
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8c52826b6032f70800000000000000
+      internalID: 9161173446429100258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_51
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 87
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2251565bfd3a8c250800000000000000
+      internalID: 5965197887668557090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_52
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 117
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a75b984273dbe190800000000000000
+      internalID: -7932013830885124189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_53
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 111
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e76c17fbef39d60800000000000000
+      internalID: 7895934669911654007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_54
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 105
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79055242b746cd20800000000000000
+      internalID: 3298402608038087039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_55
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 106
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cb06d47a6034670800000000000000
+      internalID: 8521662235542600760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_56
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 110
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf5851f20536ed00800000000000000
+      internalID: 1001546253891821503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_57
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 93
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb26b348c6aa67640800000000000000
+      internalID: 5077433012958487230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_58
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 102
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59229d664ff07b4a0800000000000000
+      internalID: -6577771188379377003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_59
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 79
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4aafa5fbd67ae870800000000000000
+      internalID: 8712907116193491534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_60
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 81
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62a7992c7c4fd9b0800000000000000
+      internalID: -5053236160728948113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_61
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af49e650d7d178d30800000000000000
+      internalID: 4433544780968793338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dappled White Leaf Shadow Overlay_62
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 33
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdd4900ddaf06f90800000000000000
+      internalID: -6962289196810314313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dappled White Leaf Shadow Overlay_0: -6964429110607278410
+      Dappled White Leaf Shadow Overlay_1: 8816347267763984850
+      Dappled White Leaf Shadow Overlay_10: 7895179135754682147
+      Dappled White Leaf Shadow Overlay_11: -6194426653080768407
+      Dappled White Leaf Shadow Overlay_12: 2593206998700466200
+      Dappled White Leaf Shadow Overlay_13: 2855440259105072744
+      Dappled White Leaf Shadow Overlay_14: -8795939142067845672
+      Dappled White Leaf Shadow Overlay_15: -8742449157855421025
+      Dappled White Leaf Shadow Overlay_16: 7441542238422408328
+      Dappled White Leaf Shadow Overlay_17: -8978070217365757644
+      Dappled White Leaf Shadow Overlay_18: -223130133308610712
+      Dappled White Leaf Shadow Overlay_19: 1218316676879029770
+      Dappled White Leaf Shadow Overlay_2: 8008542568597862523
+      Dappled White Leaf Shadow Overlay_20: -1715625336305389572
+      Dappled White Leaf Shadow Overlay_21: 3237147835891706758
+      Dappled White Leaf Shadow Overlay_22: -537911872477367630
+      Dappled White Leaf Shadow Overlay_23: 2286125618608105144
+      Dappled White Leaf Shadow Overlay_24: -3809886135570310681
+      Dappled White Leaf Shadow Overlay_25: -1918534806939955323
+      Dappled White Leaf Shadow Overlay_26: 4141631568000928653
+      Dappled White Leaf Shadow Overlay_27: -1390455558279919970
+      Dappled White Leaf Shadow Overlay_28: -4042753799251229209
+      Dappled White Leaf Shadow Overlay_29: 5820287881126390389
+      Dappled White Leaf Shadow Overlay_3: 5026019743403365906
+      Dappled White Leaf Shadow Overlay_30: -5315688575054342420
+      Dappled White Leaf Shadow Overlay_31: 5144490354313175393
+      Dappled White Leaf Shadow Overlay_32: -8764855149480547488
+      Dappled White Leaf Shadow Overlay_33: 5072819044110257589
+      Dappled White Leaf Shadow Overlay_34: 8376041646743112016
+      Dappled White Leaf Shadow Overlay_35: 2358191805620057945
+      Dappled White Leaf Shadow Overlay_36: 6292938534478617795
+      Dappled White Leaf Shadow Overlay_37: 3580296111765806278
+      Dappled White Leaf Shadow Overlay_38: -961186589106084022
+      Dappled White Leaf Shadow Overlay_39: -9207069521315849131
+      Dappled White Leaf Shadow Overlay_4: 1144140460920674742
+      Dappled White Leaf Shadow Overlay_40: 4668417348339564350
+      Dappled White Leaf Shadow Overlay_41: -4548092640362889850
+      Dappled White Leaf Shadow Overlay_42: -6696216456054667545
+      Dappled White Leaf Shadow Overlay_43: -5339308277961909761
+      Dappled White Leaf Shadow Overlay_44: 4954116038072738832
+      Dappled White Leaf Shadow Overlay_45: -8015810069687715457
+      Dappled White Leaf Shadow Overlay_46: -1315453771756785481
+      Dappled White Leaf Shadow Overlay_47: 645673116526866555
+      Dappled White Leaf Shadow Overlay_48: 4407516065273713113
+      Dappled White Leaf Shadow Overlay_49: 7623799862239624302
+      Dappled White Leaf Shadow Overlay_5: 663840119298040154
+      Dappled White Leaf Shadow Overlay_50: 9161173446429100258
+      Dappled White Leaf Shadow Overlay_51: 5965197887668557090
+      Dappled White Leaf Shadow Overlay_52: -7932013830885124189
+      Dappled White Leaf Shadow Overlay_53: 7895934669911654007
+      Dappled White Leaf Shadow Overlay_54: 3298402608038087039
+      Dappled White Leaf Shadow Overlay_55: 8521662235542600760
+      Dappled White Leaf Shadow Overlay_56: 1001546253891821503
+      Dappled White Leaf Shadow Overlay_57: 5077433012958487230
+      Dappled White Leaf Shadow Overlay_58: -6577771188379377003
+      Dappled White Leaf Shadow Overlay_59: 8712907116193491534
+      Dappled White Leaf Shadow Overlay_6: 8833303010330319815
+      Dappled White Leaf Shadow Overlay_60: -5053236160728948113
+      Dappled White Leaf Shadow Overlay_61: 4433544780968793338
+      Dappled White Leaf Shadow Overlay_62: -6962289196810314313
+      Dappled White Leaf Shadow Overlay_7: -8776731651511767641
+      Dappled White Leaf Shadow Overlay_8: -5707898851314729588
+      Dappled White Leaf Shadow Overlay_9: 267765600736163389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
