@@ -791,7 +791,7 @@ Transform:
   m_GameObject: {fileID: 121974023}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 55.18, y: 0.04, z: 0}
+  m_LocalPosition: {x: -15.3, y: 4.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3138,7 +3138,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 295908700}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 46a64102c4aa2234ab912b15cf434697, type: 3}
   m_Name: 
@@ -3169,14 +3169,14 @@ MonoBehaviour:
   zoomSmoothSpeed: 3
   useUnscaledTime: 1
   disableInteractionZoom: 0
-  defaultInteractionOrthoSize: 3
-  defaultInteractionOffset: {x: -0.29, y: 23.38}
+  defaultInteractionOrthoSize: 2
+  defaultInteractionOffset: {x: 0, y: -2}
   overrideAllInteractableZooms: 1
   minAllowedOrthoSize: 0.1
   maxAllowedOrthoSize: 20
   useBounds: 1
-  minBounds: {x: -18.3, y: 0.98}
-  maxBounds: {x: 76.2, y: 5}
+  minBounds: {x: -18.3, y: -4}
+  maxBounds: {x: 76.2, y: 8}
   shakeDuration: 0.28
   shakeMagnitude: 1.23
   debugLogZoom: 1
